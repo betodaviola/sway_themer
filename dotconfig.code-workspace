@@ -1,0 +1,34 @@
+{
+	"folders": [
+		{
+			"path": "../spectral-sandbox"
+		},
+		{
+			"path": "../viola-guitar"
+		},
+		{
+			"path": "../colectiveMisinterpretation"
+		},
+		{
+			"path": "../personal-website/robertomochetti"
+		},
+		{
+			"path": "../../../../../../home/beto/.config"
+		},
+		{
+			"path": "../todo"
+		},
+		{
+			"path": "../chancing"
+		},
+		{
+			"path": "../euclidean-pie"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "robertomochetti"
+	}
+}
